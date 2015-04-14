@@ -10,9 +10,9 @@
 
      data:[
 
-     {key:value},
+     {key:"xxx",value:123},
 
-     {key:value}...],
+     {key:"xxx",value:123},...],
 
      config:{
 
