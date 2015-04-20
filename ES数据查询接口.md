@@ -64,7 +64,7 @@ IP数    		 | ip
      * @param type  Elasticsearch的索引类型(为trackId, 开发环境下为1)
      * @param quotas  统计指标, 参数为数组形式
      * @param dimension  统计维度(时间维度下默认值为: "period", 其余统计维度的值均为ES的文档字段)
-     * @param filter  过滤器(参数形式: "city": ["成都市", "北京市"], "city"为ES的文档字段)
+     * @param filter  过滤器(参数形式: {"city": ["成都市", "北京市"]}, "city"为ES的文档字段)
      * @param start  开始时间(毫秒数)
      * @param end  结束时间(毫秒数)
      * @param interval  时间间隔(每天为24小时间隔, 大于一天的以天为间隔)
