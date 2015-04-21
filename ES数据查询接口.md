@@ -29,7 +29,6 @@ IP数    		 | ip
 新访客比率	 | nuvRate
 平均访问时长   | avgTime
 平均访问页数   | avgPage
-忠诚度     	 | loyalty
 
 
 ### 统计维度标识
