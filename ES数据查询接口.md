@@ -35,7 +35,7 @@ IP数    		 | ip
 
 **Elasticsearch** 查询维度(dimension)传入的参数说明:
 
-> **Note:** 除时间轴维度外, 其余维度的参数均为ES的文档字段;若不需要维度传入null即可
+> **Note:** 除时间轴维度外, 其余维度的参数均为ES的文档字段; 若不需要维度传入null即可
 
 时间轴维度
 :   period
@@ -63,7 +63,7 @@ IP数    		 | ip
      * @param type  Elasticsearch的索引类型(为trackId, 开发环境下为1)
      * @param quotas  统计指标, 参数为数组形式
      * @param dimension  统计维度(时间维度下默认值为: "period", 其余统计维度的值均为ES的文档字段)
-     * @param filters  过滤器(参数形式为JSON对象数组: [{"city": ["成都市", "北京市"]}, {"rf_type": [1, 2]}],               "city"与"rf_type"为ES的文档字段)
+     * @param filters  过滤器(参数形式为JSON对象数组: [{"city": ["成都市", "北京市"]}, {"rf_type": [1, 2]}], "city"与"rf_type"为ES的文档字段)
      * @param start  开始时间(毫秒数)
      * @param end  结束时间(毫秒数)
      * @param interval  时间间隔(每天为24小时间隔, 大于一天的以天为间隔)
