@@ -11,4 +11,9 @@ Welcome to the sshuiyan wiki!
 # 常用框架
 
 [流程控制 async](https://github.com/caolan/async)
+
 [js工具类 underscore](https://github.com/jashkenas/underscore)
+
+# 网站开发
+
+[性能指标参考](https://developer.yahoo.com/performance/rules.html)
