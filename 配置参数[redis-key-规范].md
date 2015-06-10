@@ -1,8 +1,9 @@
 匹配规则 | key   |  value
 --------|-------|---------
-trackid ->siteid|  **track**:[trackid] | [_站点JSON_]
-siteid -> 鼠标点击|  **mouse**:[siteid]:[url] | [true\|false]
-siteid -> 事件跟踪 |  **evt**:[siteid]:[url] | [_事件配置JSON_]
+trackid -> siteid | **t**:[trackid] | [siteid]
+trackid ->sitejson|  **tj**:[trackid] | [_站点JSON_]
+siteid -> 鼠标点击|  **m**:[siteid]:[url] | [true\|false]
+siteid -> 事件跟踪 |  **e**:[siteid]:[url] | [_事件配置JSON_]
 
 
 ### Example
