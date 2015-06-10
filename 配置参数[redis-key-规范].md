@@ -2,11 +2,20 @@
 --------|-------|---------
 trackid -> siteid | **t**:[trackid] | [siteid]
 trackid ->sitejson|  **tj**:[trackid] | [[站点JSON](https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E7%AB%99%E7%82%B9-json)]
-siteid -> 鼠标点击|  [siteid]:**m**:[url] | [true\|false]
+siteid -> 鼠标点击|  [siteid]:**m**:[url] | [鼠标点击JSON]
 siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E4%BA%8B%E4%BB%B6%E9%85%8D%E7%BD%AEjson)]
 
 
 ### Example
+
+#### 鼠标点击JSON
+
+``` json
+{
+    "mouse": true
+}
+
+```
 
 #### 站点 JSON
 
