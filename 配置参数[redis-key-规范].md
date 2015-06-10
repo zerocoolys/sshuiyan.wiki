@@ -35,7 +35,8 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
       {
           "id" : "elementid",
           "evttag" : "btn_click"
-      }
+      },
+      ......
    ]
 
 }
