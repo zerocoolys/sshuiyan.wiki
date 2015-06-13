@@ -1,6 +1,6 @@
 匹配规则 | key   |  value
 --------|-------|---------
-trackid -> typeod | **tt**:[trackid] | [estypeid]
+trackid -> typeid | **tt**:[trackid] | [estypeid]
 trackid -> siteid | **ts**:[trackid] | [siteid]
 trackid ->sitejson|  **tsj**:[trackid] | [[站点JSON](https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E7%AB%99%E7%82%B9-json)]
 siteid -> 鼠标点击|  [siteid]:**m**:[url] | [[鼠标点击JSON](https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E9%BC%A0%E6%A0%87%E7%82%B9%E5%87%BBjson)]
@@ -23,7 +23,8 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
 ``` json
 {
   "siteid":".....",
-  "siteurl":"http://www.163.com"
+  "siteurl":"http://www.163.com",
+  "sitepause":"true|false"//true:暂停，false:开启（默认）
 }
 
 ````
