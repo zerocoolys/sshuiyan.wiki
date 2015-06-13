@@ -29,14 +29,15 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
 
 ````
 
-#### 事件配置JSON
+#### 事件转换配置JSON
 
 ``` json
 {
    "evt":[
       {
-          "id" : "elementid",
-          "evttag" : "btn_click"
+          "id" : "elementid",  事件元素ID
+          "evttag" : "btn_click",  事件目标名称
+          "evpage" :"www.best-ad.cn/login"  事件转换页面
       },
       ......
    ]
@@ -50,6 +51,15 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
 {
     "ttpause" : "true|false",  true:暂停，false:开启（默认）
     "tttime" : "30"   时长 单位：秒
+}
+
+```
+#### PV转换JSON
+
+``` json
+{
+    "pvpause" : "true|false",  true:暂停，false:开启（默认）
+    "pvtimes" : "3"   访问次数 单位:次
 }
 
 ```
