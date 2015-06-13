@@ -24,7 +24,7 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
 {
   "siteid":".....",
   "siteurl":"http://www.163.com",
-  "sitepause":"true|false"//true:暂停，false:开启（默认）
+  "sitepause":"true|false"  true:暂停，false:开启（默认）
 }
 
 ````
@@ -41,6 +41,15 @@ siteid -> 事件跟踪 |  [siteid]:**e**:[url] | [[事件配置JSON](https://git
       ......
    ]
 
+}
+
+```
+#### 时长转换JSON
+
+``` json
+{
+    "ttpause" : "true|false",  true:暂停，false:开启（默认）
+    "tttime" : "30"   时长 单位：秒
 }
 
 ```
