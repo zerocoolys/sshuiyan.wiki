@@ -3,6 +3,9 @@
 trackid -> typeid | **tt**:[trackid] | [estypeid]
 trackid -> siteid | **ts**:[trackid] | [siteid]
 siteid -> trackid | **st**:[siteid] |[trackid]
+trackid ->siteurl| **tsu**:[trackid] |[siteurl
+***
+]
 trackid ->sitejson| **tsj**:[trackid] | [[站点JSON]
 (https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E7%AB%99%E7%82%B9-json)]
 siteid -> 鼠标点击|  [siteid]:**m**:[site_url] | [[鼠标点击JSON](https://github.com/zerocoolys/sshuiyan/wiki/%E9%85%8D%E7%BD%AE%E5%8F%82%E6%95%B0%5Bredis-key-%E8%A7%84%E8%8C%83%5D#%E9%BC%A0%E6%A0%87%E7%82%B9%E5%87%BBjson)]
